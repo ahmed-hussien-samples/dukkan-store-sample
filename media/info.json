@@ -1,0 +1,19 @@
+{
+  "title_en": "Dukkan Store",
+  "title_ar": "متجر دكان",
+  "summary_en": "Bilingual online store with a filtered shop, product pages, a cart and full right-to-left Arabic routes, built in Next.js 16.",
+  "summary_ar": "متجر إلكتروني ثنائي اللغة بصفحات منتجات وسلة مشتريات وواجهة عربية كاملة من اليمين للشمال، مبني بـ Next.js 16.",
+  "technologies": [
+    "Next.js 16 (App Router)",
+    "React 19",
+    "TypeScript",
+    "Hand-written CSS design system",
+    "localStorage cart"
+  ],
+  "live_url": "https://dukkan-store.surge.sh/en/",
+  "cover": "media/cover.jpg",
+  "date": "2026-12",
+  "description_en": "A complete multi-page store: home, a shop with filters, product pages, about, shipping and returns, and a contact form. English and Arabic are separate server-rendered routes under /en and /ar with a real right-to-left layout, not a client-side text swap. Cart state is client-side, so the same code runs on a Node host or as a static export. The catalogue, prices and photos are placeholder content kept in one file, so a real catalogue can replace them.",
+  "description_ar": "متجر كامل متعدد الصفحات: الرئيسية، المتجر بفلاتر، صفحات المنتجات، من نحن، الشحن والاسترجاع، ونموذج تواصل. الإنجليزي والعربي مسارات منفصلة على السيرفر تحت /en و /ar بتخطيط حقيقي من اليمين للشمال، مش تبديل نصوص في المتصفح. السلة بتشتغل في المتصفح، فالكود نفسه بيشتغل على سيرفر Node أو كـ static export. الكتالوج والأسعار والصور محتوى مؤقت في ملف واحد يقدر يتبدل بكتالوج حقيقي.",
+  "repository": "https://github.com/ahmed-hussien-samples/dukkan-store-sample"
+}
